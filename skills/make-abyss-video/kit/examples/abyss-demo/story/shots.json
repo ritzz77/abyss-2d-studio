@@ -1,0 +1,559 @@
+{
+ "title": "Abyss Studio Demo",
+ "duration": 88.5,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0,
+   "end": 4.2,
+   "line": "Picture this. You're a lobster diver, about 14 m down off the tip of Cape Cod.",
+   "scene": "shallow seabed wide, diver swims right past kelp to the trap, depth counter 12->14 m, globe pops on 'Cape'",
+   "set": "seabed",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.5,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "underwater",
+    "gain": -20
+   },
+   "notes": ""
+  },
+  {
+   "id": "s002",
+   "start": 4.2,
+   "end": 7.4,
+   "line": "Your regulator is still in your mouth.",
+   "scene": "black void, diver silhouette, bubbles, REGULATOR callout",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "underwater",
+    "gain": -24
+   },
+   "notes": ""
+  },
+  {
+   "id": "s003",
+   "start": 7.4,
+   "end": 10.4,
+   "line": "Your first thought is shark. But there are no teeth.",
+   "scene": "shark silhouette fades in, SHARK? tag, TEETH crossed out",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "rumble",
+     "gain": -10
+    },
+    {
+     "at": 2.1,
+     "name": "blip",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "underwater",
+    "gain": -24
+   },
+   "notes": ""
+  },
+  {
+   "id": "s004",
+   "start": 10.4,
+   "end": 13.6,
+   "line": "A humpback is sixteen metres long.",
+   "scene": "whale cartoon with tiny diver for scale, 16 m size bar",
+   "set": "open water",
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "whalecall",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "underwater",
+    "gain": -20
+   },
+   "notes": ""
+  },
+  {
+   "id": "s005",
+   "start": 13.6,
+   "end": 16.6,
+   "line": "And its throat is closing around you.",
+   "scene": "x-ray grid, glowing diver between throat walls, pressure gauge climbs",
+   "set": "xray",
+   "bars": "none",
+   "in": {
+    "type": "flash"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sonar",
+     "gain": -12
+    },
+    {
+     "at": 0.4,
+     "name": "creak",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "rumble",
+    "gain": -22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s006",
+   "start": 16.6,
+   "end": 20.2,
+   "line": "Now picture the same moment, two thousand kilometres above a gas giant.",
+   "scene": "astronaut drifting over ringed planet, altitude counter, VISOR callout, oxygen gauge",
+   "set": "space",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "radio",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "spacehum",
+    "gain": -20
+   },
+   "notes": ""
+  },
+  {
+   "id": "s007",
+   "start": 20.2,
+   "end": 22.5,
+   "line": "",
+   "scene": "chapter card 02 THE EVENT HORIZON over a black hole",
+   "set": "space",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "spacehum",
+    "gain": -22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s008",
+   "start": 22.5,
+   "end": 25.5,
+   "line": "Real footage drops in for proof.",
+   "scene": "FOOTAGE: demo clip (self-test)",
+   "set": "demo",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "underwater",
+    "gain": -22
+   },
+   "notes": "",
+   "footage": {
+    "label": "DEMO CLIP",
+    "zoom": 0.05,
+    "file": "footage/s008.mp4",
+    "in": 0.0,
+    "credit": {
+     "short": "Synthetic test clip",
+     "title": "demo_footage.mp4",
+     "author": "Synthetic test clip",
+     "license": "own / provided by the creator",
+     "page": "",
+     "source": "local"
+    }
+   }
+  },
+  {
+   "id": "s009",
+   "start": 25.5,
+   "end": 29.0,
+   "line": "It is about the length of a city bus, and a third of it is head.",
+   "scene": "scale: sperm whale + bus + bracket",
+   "set": "demo",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "underwater",
+    "gain": -22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s010",
+   "start": 29.0,
+   "end": 32.5,
+   "line": "The biggest predator with teeth that has ever lived.",
+   "scene": "fact stack beside the whale",
+   "set": "demo",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "underwater",
+    "gain": -22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s011",
+   "start": 32.5,
+   "end": 36.0,
+   "line": "And what does it hunt? Squid.",
+   "scene": "squid in spotlight, SQUID. big word",
+   "set": "demo",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "underwater",
+    "gain": -22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s012",
+   "start": 36.0,
+   "end": 39.5,
+   "line": "It dives two kilometres down and holds its breath for over twenty minutes.",
+   "scene": "dive: depth ruler + ring timer",
+   "set": "demo",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "underwater",
+    "gain": -22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s013",
+   "start": 39.5,
+   "end": 43.0,
+   "line": "In total darkness, it hears you first.",
+   "scene": "radar scan + lock-on",
+   "set": "demo",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "underwater",
+    "gain": -22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s014",
+   "start": 43.0,
+   "end": 46.5,
+   "line": "The loudest animal on Earth.",
+   "scene": "meter bar 236 dB + NEVER PROVEN stamp",
+   "set": "demo",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "underwater",
+    "gain": -22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s015",
+   "start": 46.5,
+   "end": 50.0,
+   "line": "So what would you do?",
+   "scene": "YOUR OPTIONS menu",
+   "set": "demo",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "underwater",
+    "gain": -22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s016",
+   "start": 50.0,
+   "end": 53.5,
+   "line": "In 1820, one rammed the whaleship Essex.",
+   "scene": "history: surface split + sailing ship + RAMMED",
+   "set": "demo",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "underwater",
+    "gain": -22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s017",
+   "start": 53.5,
+   "end": 57.0,
+   "line": "Before whaling, there were over a million. Today, about a third.",
+   "scene": "icon grid + counter",
+   "set": "demo",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "underwater",
+    "gain": -22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 57.0,
+   "end": 60.5,
+   "line": "It mostly eats squid.",
+   "scene": "pie chart + translating popup",
+   "set": "demo",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "underwater",
+    "gain": -22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s019",
+   "start": 60.5,
+   "end": 64.0,
+   "line": "To a sperm whale, you are a fly.",
+   "scene": "split screen + inset card",
+   "set": "demo",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "underwater",
+    "gain": -22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s020",
+   "start": 64.0,
+   "end": 67.5,
+   "line": "Researchers in Dominica analysed thousands of codas.",
+   "scene": "map + counter",
+   "set": "demo",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "underwater",
+    "gain": -22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s021",
+   "start": 67.5,
+   "end": 71.0,
+   "line": "It has the largest brain of any animal, ever.",
+   "scene": "balance scale",
+   "set": "demo",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "underwater",
+    "gain": -22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s022",
+   "start": 71.0,
+   "end": 74.5,
+   "line": "Technically, it was self-defence.",
+   "scene": "paper prop + stamp",
+   "set": "demo",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "underwater",
+    "gain": -22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s023",
+   "start": 74.5,
+   "end": 78.0,
+   "line": "No light. So how does it hunt?",
+   "scene": "title card",
+   "set": "demo",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "underwater",
+    "gain": -22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 78.0,
+   "end": 81.5,
+   "line": "Sailors called it a monster.",
+   "scene": "parchment + MONSTER? stamp",
+   "set": "demo",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "underwater",
+    "gain": -22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s025",
+   "start": 81.5,
+   "end": 85.0,
+   "line": "Inside that giant head...",
+   "scene": "x-ray slice reveal",
+   "set": "demo",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "underwater",
+    "gain": -22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s026",
+   "start": 85.0,
+   "end": 88.5,
+   "line": "Thanks for watching.",
+   "scene": "end screen",
+   "set": "demo",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "underwater",
+    "gain": -22
+   },
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 10.4,
+   "mood": "mystery",
+   "intensity": 0.35
+  },
+  {
+   "start": 10.4,
+   "end": 88.5,
+   "mood": "dark",
+   "intensity": 0.55
+  }
+ ],
+ "sfx": []
+}
